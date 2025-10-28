@@ -47,7 +47,7 @@ Check out also the [WebGL 3D engine](https://github.com/michalzalobny/webgl-view
 
 - **SDL2**
 
-  - **Command:** `sudo apt install libsd12-dev`
+  - **Command:** `sudo apt install libsdl2-dev`
 
 # Mac Installation
 
